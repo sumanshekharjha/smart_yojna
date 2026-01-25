@@ -197,19 +197,10 @@ async def get_stats():
         logger.error(f"Error getting stats: {e}")
         raise HTTPException(status_code=500, detail=str(e))
 
-if __name__ == "__main__":
-    logger.info("🔥 Starting server...")
-    host = os.getenv("SERVER_HOST", "0.0.0.0")
-    port = int(os.getenv("SERVER_PORT", 8000))
-    reload = False
     
-    logger.info(f"🌐 Server will listen on {host}:{port}")
-    logger.info(f"📝 Environment: {os.getenv('ENVIRONMENT', 'development')}")
-    
-    uvicorn.run(
-        "server:app", 
-        host=host, 
-        port=port, 
-        reload=reload,
-        log_level="info"
-    )
+    if __name__ == "__main__":
+        import os
+        import uvicorn
+
+        port = int(os.environ.get("PORT", 8000))
+        uvicorn.run("server:app", host="0.0.0.0", port=port)
