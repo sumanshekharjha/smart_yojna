@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Help | Smart Yojana Assistant</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4faff;
+}
+
+/* HERO */
+.help-hero {
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+    color: white;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.help-hero h1 {
+    font-weight: bold;
+}
+
+/* CARD */
+.help-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+.footer {
+    background-color: #2563eb;
+    color: white;
+    padding: 40px 0;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-primary" href="index.html">Smart Yojana Assistant</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html" data-key="nav_home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html" data-key="nav_about">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="help.html" data-key="nav_help">Help</a></li>
+        <li class="nav-item"><a class="nav-link" href="chatbot.html" data-key="nav_chat">Chat</a></li>
+      </ul>
+
+      <a href="chatbot.html" class="btn btn-primary" data-key="nav_check">Check Eligibility</a>
+
+      <!-- Language Buttons -->
+      <div class="ms-3 d-flex gap-2">
+        <button class="btn btn-outline-primary btn-sm" onclick="setLanguage('en')">EN</button>
+        <button class="btn btn-outline-primary btn-sm" onclick="setLanguage('hi')">हिंदी</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="help-hero">
+    <h1 data-key="help_title">Help & FAQs</h1>
+    <p class="mt-2" data-key="help_subtitle">
+        Answers to common questions about using Smart Yojana Assistant
+    </p>
+</div>
+
+<!-- HELP CONTENT -->
+<div class="container my-5">
+    <div class="help-card">
+
+        <div class="accordion" id="helpAccordion">
+
+            <!-- Q1 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button"
+                            data-bs-toggle="collapse" data-bs-target="#q1"
+                            data-key="faq1_q">
+                        What is Smart Yojana Assistant?
+                    </button>
+                </h2>
+                <div id="q1" class="accordion-collapse collapse show">
+                    <div class="accordion-body" data-key="faq1_a">
+                        Smart Yojana Assistant is an AI-powered platform that helps
+                        citizens find government schemes they are eligible for.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q2 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button"
+                            data-bs-toggle="collapse" data-bs-target="#q2"
+                            data-key="faq2_q">
+                        How does eligibility checking work?
+                    </button>
+                </h2>
+                <div id="q2" class="accordion-collapse collapse">
+                    <div class="accordion-body" data-key="faq2_a">
+                        The chatbot asks basic details like age, income, category,
+                        and occupation to determine suitable schemes.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q3 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button"
+                            data-bs-toggle="collapse" data-bs-target="#q3"
+                            data-key="faq3_q">
+                        Is my personal data safe?
+                    </button>
+                </h2>
+                <div id="q3" class="accordion-collapse collapse">
+                    <div class="accordion-body" data-key="faq3_a">
+                        Yes. We do not store personal data. The information is used
+                        only to suggest schemes during the session.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q4 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button"
+                            data-bs-toggle="collapse" data-bs-target="#q4"
+                            data-key="faq4_q">
+                        Is this an official government website?
+                    </button>
+                </h2>
+                <div id="q4" class="accordion-collapse collapse">
+                    <div class="accordion-body" data-key="faq4_a">
+                        No. This is an informational platform built to help users
+                        understand government schemes easily.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q5 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button"
+                            data-bs-toggle="collapse" data-bs-target="#q5"
+                            data-key="faq5_q">
+                        How can I apply for a scheme?
+                    </button>
+                </h2>
+                <div id="q5" class="accordion-collapse collapse">
+                    <div class="accordion-body" data-key="faq5_a">
+                        Once a scheme is identified, you can apply through the
+                        official government portal or nearest service center.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-md-3">
+                <h6>About</h6>
+                <a class="nav-link" href="about.html">About</a>
+                <a href="#">Why is it Useful?</a>
+                <a class="nav-link"href="work.html"></a>
+            </div>
+
+            <div class="col-md-3">
+                <h6>Support</h6>
+                <a class="nav-link" href="help.html"></a>
+                <a class="nav-link" href="contact.html">Contact</a>
+                <a class="nav-link" href="support.html">User Support</a>
+            </div>
+
+            <div class="col-md-3">
+                <h6>Legal</h6>
+                <a class="nav-link"href="privacy-policy.html">Privacy Policy</a>
+                <a class="nav-link" href="terms.html">Terms & Conditions</a>
+            </div>
+
+            <div class="col-md-3">
+                <h6>Smart Yojana Assistant</h6>
+                <p>
+                    An AI-driven initiative to bridge the gap between citizens
+                    and government welfare schemes.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            Built for Hackathon | AI for Social Good
+        </div>
+    </div>
+</footer>
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="lang.js"></script>
+
+</body>
+</html>

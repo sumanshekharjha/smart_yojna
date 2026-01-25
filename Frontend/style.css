@@ -1,0 +1,126 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* MAIN CHAT */
+.chat-wrapper {
+    width: 650px;
+    height: 800px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.35);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* HEADER */
+.chat-header {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    background: #2563eb;
+    color: white;
+    padding: 22px;
+}
+
+.bot-icon {
+    font-size: 42px;
+}
+
+.chat-header h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.chat-header span {
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+/* CHAT BOX */
+.chat-box {
+    flex: 1;
+    padding: 22px;
+    background: #f4f7ff;
+    overflow-y: auto;
+}
+
+/* MESSAGES */
+.bot-message,
+.user-message {
+    max-width: 75%;
+    padding: 16px 20px;
+    margin-bottom: 16px;
+    border-radius: 18px;
+    font-size: 16px;
+    line-height: 1.6;
+    animation: fadeIn 0.3s ease-in;
+}
+
+.bot-message {
+    background: #e0e7ff;
+    color: #1e3a8a;
+    border-top-left-radius: 0;
+}
+
+.user-message {
+    background: #2563eb;
+    color: white;
+    margin-left: auto;
+    border-top-right-radius: 0;
+}
+
+/* INPUT */
+.chat-input {
+    display: flex;
+    gap: 10px;
+    padding: 14px;
+    border-top: 1px solid #ddd;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 14px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.chat-input button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 0 28px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.chat-input button:hover {
+    background: #1e40af;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .chat-wrapper {
+        width: 95%;
+        height: 90vh;
+    }
+}

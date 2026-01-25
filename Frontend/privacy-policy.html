@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Privacy Policy | Smart Yojana Assistant</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4faff;
+}
+
+/* HERO */
+.privacy-hero {
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+    color: white;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.privacy-hero h1 {
+    font-weight: bold;
+}
+
+/* CONTENT */
+.privacy-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+.footer {
+    background-color: #2563eb;
+    color: white;
+    padding: 40px 0;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-primary" href="index.html">Smart Yojana Assistant</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html" data-key="nav_home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html" data-key="nav_about">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="privacy-policy.html" data-key="nav_privacy">Privacy Policy</a></li>
+        <li class="nav-item"><a class="nav-link" href="chatbot.html" data-key="nav_chat">Chat</a></li>
+      </ul>
+
+      <a href="chatbot.html" class="btn btn-primary" data-key="nav_check">Check Eligibility</a>
+
+      <!-- Language Buttons -->
+      <div class="ms-3 d-flex gap-2">
+        <button class="btn btn-outline-primary btn-sm" onclick="setLanguage('en')">EN</button>
+        <button class="btn btn-outline-primary btn-sm" onclick="setLanguage('hi')">हिंदी</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="privacy-hero">
+    <h1 data-key="privacy_title">Privacy Policy</h1>
+    <p class="mt-2" data-key="privacy_subtitle">
+        Your privacy is important to us
+    </p>
+</div>
+
+<!-- CONTENT -->
+<div class="container my-5">
+    <div class="privacy-card">
+
+        <h5 data-key="privacy_intro_title">1. Introduction</h5>
+        <p data-key="privacy_intro_text">
+            Smart Yojana Assistant respects the privacy of its users. This Privacy Policy
+            explains how information is used while interacting with our platform.
+        </p>
+
+        <h5 data-key="privacy_data_title">2. Information We Collect</h5>
+        <p data-key="privacy_data_text">
+            We may ask users for basic details such as age, income range, category,
+            and occupation only to determine eligibility for government schemes.
+        </p>
+
+        <h5 data-key="privacy_use_title">3. How Information Is Used</h5>
+        <p data-key="privacy_use_text">
+            The information provided is used solely to suggest relevant government
+            schemes during the current session.
+        </p>
+
+        <h5 data-key="privacy_store_title">4. Data Storage</h5>
+        <p data-key="privacy_store_text">
+            We do not store, share, or sell any personal data. All information
+            is processed temporarily and discarded after use.
+        </p>
+
+        <h5 data-key="privacy_third_title">5. Third-Party Services</h5>
+        <p data-key="privacy_third_text">
+            This platform does not integrate with third-party services that
+            collect personal user data.
+        </p>
+
+        <h5 data-key="privacy_changes_title">6. Changes to This Policy</h5>
+        <p data-key="privacy_changes_text">
+            This Privacy Policy may be updated in the future to reflect improvements
+            or changes in the platform.
+        </p>
+
+        <h5 data-key="privacy_contact_title">7. Contact</h5>
+        <p data-key="privacy_contact_text">
+            If you have any questions regarding this Privacy Policy, please
+            contact us through the Contact page.
+        </p>
+
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-md-3">
+                <h6>About</h6>
+                <a class="nav-link" href="about.html">About</a>
+                <a href="#">Why is it Useful?</a>
+                <a class="nav-link"href="work.html">How It Works</a>
+            </div>
+
+            <div class="col-md-3">
+                <h6>Support</h6>
+                <a class="nav-link" href="help.html"></a>
+                <a class="nav-link" href="contact.html">Contact</a>
+                <a class="nav-link" href="support.html">User Support</a>
+            </div>
+
+            <div class="col-md-3">
+                <h6>Legal</h6>
+                <a class="nav-link"href="privacy-policy.html">Privacy Policy</a>
+                <a class="nav-link" href="terms.html">Terms & Conditions</a></div>
+
+            <div class="col-md-3">
+                <h6>Smart Yojana Assistant</h6>
+                <p>
+                    An AI-driven initiative to bridge the gap between citizens and government welfare schemes.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            Built for Hackathon | AI for Social Good
+        </div>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="lang.js"></script>
+
+</body>
+</html>
