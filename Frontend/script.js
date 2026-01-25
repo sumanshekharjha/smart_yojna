@@ -6,7 +6,7 @@ localStorage.setItem("user_id", userId);
 const API_ENDPOINT = (() => {
   // Always use localhost:8000 for the backend API
   // The frontend can be served from anywhere, but the API is always at localhost:8000
-  return "http://127.0.0.1:8000";
+  return "https://smartyojna.onrender.com";
 })();
 
 console.log("API Endpoint:", API_ENDPOINT);
