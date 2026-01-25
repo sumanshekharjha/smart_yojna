@@ -5,72 +5,91 @@
 <title>About Us | Smart Yojana Assistant</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!-- Bootstrap -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
 
 <style>
-body {
-    font-family: Arial, sans-serif;
-    background: #f4faff;
-}
+    :root {
+        --primary-dark: #0f172a;
+        --accent-gold: #b59410;
+        --gov-blue: #1e40af;
+        --bg-light: #f4faff;
+    }
 
-/* HERO */
-.about-hero {
-    background: linear-gradient(135deg, #2563eb, #3b82f6);
-    color: white;
-    padding: 80px 20px;
-    text-align: center;
-}
+    body {
+        font-family: 'Inter', sans-serif;
+        background: var(--bg-light);
+    }
 
-.about-hero h1 {
-    font-weight: bold;
-}
+    /* NAVBAR */
+    .navbar {
+        border-bottom: 2px solid var(--accent-gold);
+    }
 
-/* SECTION */
-.section {
-    padding: 60px 0;
-}
+    /* HERO */
+    .about-hero {
+        background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+        color: white;
+        padding: 80px 20px;
+        text-align: center;
+    }
 
-.section h2 {
-    color: #2563eb;
-    font-weight: bold;
-    margin-bottom: 20px;
-}
+    .about-hero h1 {
+        font-family: 'Playfair Display', serif;
+        font-weight: bold;
+        font-size: 3rem;
+    }
 
-/* CARD */
-.about-card {
-    background: white;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-    height: 100%;
-}
+    /* SECTION */
+    .section {
+        padding: 60px 0;
+    }
 
-/* FOOTER */
-.footer {
-    background-color: #2563eb;
-    color: white;
-    padding: 40px 0;
-}
+    .section h2 {
+        color: var(--gov-blue);
+        font-family: 'Playfair Display', serif;
+        font-weight: bold;
+        margin-bottom: 20px;
+    }
 
-.footer-bottom {
-    text-align: center;
-    margin-top: 20px;
-    font-size: 14px;
-    border-top: 1px solid rgba(255,255,255,0.3);
-    padding-top: 15px;
-}
+    /* CARD */
+    .about-card {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        height: 100%;
+        transition: 0.3s;
+        border: 1px solid transparent;
+    }
+
+    .about-card:hover {
+        border-color: var(--accent-gold);
+        transform: translateY(-5px);
+    }
+
+    /* FOOTER */
+    .footer {
+        background-color: var(--primary-dark);
+        color: white;
+        padding: 40px 0;
+    }
+
+    .footer-bottom {
+        text-align: center;
+        font-size: 14px;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        padding-top: 15px;
+    }
 </style>
 </head>
 
 <body>
 
-<!-- NAVBAR -->
 <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
   <div class="container">
-    <a class="navbar-brand fw-bold text-primary" href="index.html"
-       data-key="hero_title">Smart Yojana Assistant</a>
+    <a class="navbar-brand fw-bold text-dark" href="index.html" data-key="nav_brand">Smart Yojana Assistant</a>
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
       <span class="navbar-toggler-icon"></span>
@@ -89,32 +108,28 @@ body {
         </li>
       </ul>
 
-      <a href="chatbot.html" class="btn btn-primary me-3" data-key="nav_check">
+      <a href="chatbot.html" class="btn btn-primary me-3 rounded-pill px-4" data-key="nav_check">
         Check Eligibility
       </a>
 
-      <!-- Language Buttons -->
       <div class="d-flex gap-2">
-        <button class="btn btn-outline-primary btn-sm" onclick="setLanguage('en')">EN</button>
-        <button class="btn btn-outline-primary btn-sm" onclick="setLanguage('hi')">हिंदी</button>
+        <button class="btn btn-outline-dark btn-sm" onclick="setLanguage('en')">EN</button>
+        <button class="btn btn-outline-dark btn-sm" onclick="setLanguage('hi')">हिंदी</button>
       </div>
     </div>
   </div>
 </nav>
 
-<!-- HERO -->
 <div class="about-hero">
     <h1 data-key="about_title">About Smart Yojana Assistant</h1>
-    <p class="mt-3" data-key="about_subtitle">
+    <p class="mt-3 opacity-75" data-key="about_subtitle">
         Using AI to connect citizens with the government schemes they deserve
     </p>
 </div>
 
-<!-- ABOUT SECTION -->
 <div class="container section">
     <div class="row g-4">
 
-        <!-- MISSION -->
         <div class="col-md-6">
             <div class="about-card">
                 <h2 data-key="about_mission">🌍 Our Mission</h2>
@@ -129,7 +144,6 @@ body {
             </div>
         </div>
 
-        <!-- WHAT WE DO -->
         <div class="col-md-6">
             <div class="about-card">
                 <h2 data-key="about_what">🤖 What We Do</h2>
@@ -145,7 +159,6 @@ body {
             </div>
         </div>
 
-        <!-- WHY IT MATTERS -->
         <div class="col-md-6">
             <div class="about-card">
                 <h2 data-key="about_why">💡 Why This Matters</h2>
@@ -161,7 +174,6 @@ body {
             </div>
         </div>
 
-        <!-- SOCIAL GOOD -->
         <div class="col-md-6">
             <div class="about-card">
                 <h2 data-key="about_social">🚀 Built for Social Good</h2>
@@ -179,7 +191,6 @@ body {
     </div>
 </div>
 
-<!-- FOOTER -->
 <footer class="footer">
     <div class="container">
         <div class="footer-bottom" data-key="footer_text">
@@ -188,9 +199,84 @@ body {
     </div>
 </footer>
 
-<!-- Scripts -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-<script src="js/lang.js"></script>
+
+<script>
+    // 1. Define the translations for your content
+    const translations = {
+        'en': {
+            'nav_brand': 'Smart Yojana Assistant',
+            'nav_home': 'Home',
+            'nav_about': 'About',
+            'nav_chat': 'Chat',
+            'nav_check': 'Check Eligibility',
+            'about_title': 'About Smart Yojana Assistant',
+            'about_subtitle': 'Using AI to connect citizens with the government schemes they deserve',
+            'about_mission': '🌍 Our Mission',
+            'about_mission_text': 'Smart Yojana Assistant aims to simplify access to government welfare schemes using Artificial Intelligence.',
+            'about_mission_text2': 'Our mission is to ensure that every eligible citizen can easily discover and understand government schemes.',
+            'about_what': '🤖 What We Do',
+            'about_what_text': 'We provide an AI-powered chatbot that asks simple questions to identify suitable government schemes.',
+            'about_point1': 'AI-based eligibility checking',
+            'about_point2': 'Simple chat-based interaction',
+            'about_point3': 'Clear explanation of benefits',
+            'about_why': '💡 Why This Matters',
+            'about_why_text': 'Many government schemes fail to reach the right people due to lack of awareness and language barriers.',
+            'about_why_point1': 'User-friendly design',
+            'about_why_point2': 'Accessible for everyone',
+            'about_why_point3': 'Inclusive platform',
+            'about_social': '🚀 Built for Social Good',
+            'about_social_text': 'This project was developed as a hackathon initiative with the vision of using AI for social impact.',
+            'about_social_text2': 'It demonstrates how technology can empower citizens and improve transparency in governance.',
+            'footer_text': 'Built for Hackathon | AI for Social Good'
+        },
+        'hi': {
+            'nav_brand': 'स्मार्ट योजना सहायक',
+            'nav_home': 'होम',
+            'nav_about': 'विवरण',
+            'nav_chat': 'चैट',
+            'nav_check': 'पात्रता जांचें',
+            'about_title': 'स्मार्ट योजना सहायक के बारे में',
+            'about_subtitle': 'नागरिकों को सरकारी योजनाओं से जोड़ने के लिए एआई का उपयोग',
+            'about_mission': '🌍 हमारा मिशन',
+            'about_mission_text': 'स्मार्ट योजना सहायक का लक्ष्य एआई का उपयोग करके सरकारी योजनाओं तक पहुंच को सरल बनाना है।',
+            'about_mission_text2': 'हमारा लक्ष्य यह सुनिश्चित करना है कि हर पात्र नागरिक आसानी से योजनाओं को समझ सके।',
+            'about_what': '🤖 हम क्या करते हैं',
+            'about_what_text': 'हम एक एआई चैटबॉट प्रदान करते हैं जो उपयुक्त योजनाओं की पहचान करने के लिए सरल प्रश्न पूछता है।',
+            'about_point1': 'एआई-आधारित पात्रता जांच',
+            'about_point2': 'सरल चैट इंटरफेस',
+            'about_point3': 'लाभों का स्पष्ट विवरण',
+            'about_why': '💡 यह क्यों महत्वपूर्ण है',
+            'about_why_text': 'जागरूकता और भाषा की कमी के कारण कई योजनाएं सही लोगों तक नहीं पहुंच पाती हैं।',
+            'about_why_point1': 'उपयोगकर्ता के अनुकूल डिजाइन',
+            'about_why_point2': 'सभी के लिए सुलभ',
+            'about_why_point3': 'समावेशी मंच',
+            'about_social': '🚀 सामाजिक भलाई के लिए',
+            'about_social_text': 'यह परियोजना सामाजिक प्रभाव के लिए एआई का उपयोग करने के विजन के साथ एक हैकथॉन पहल के रूप में विकसित की गई थी।',
+            'about_social_text2': 'यह दिखाता है कि कैसे तकनीक नागरिकों को सशक्त बना सकती है।',
+            'footer_text': 'सामाजिक भलाई के लिए एआई'
+        }
+    };
+
+    // 2. Function to switch language
+    function setLanguage(lang) {
+        localStorage.setItem('preferredLang', lang);
+        
+        const elements = document.querySelectorAll('[data-key]');
+        elements.forEach(el => {
+            const key = el.getAttribute('data-key');
+            if (translations[lang] && translations[lang][key]) {
+                el.innerText = translations[lang][key];
+            }
+        });
+    }
+
+    // 3. Load saved language on startup
+    document.addEventListener('DOMContentLoaded', () => {
+        const savedLang = localStorage.getItem('preferredLang') || 'en';
+        setLanguage(savedLang);
+    });
+</script>
 
 </body>
 </html>

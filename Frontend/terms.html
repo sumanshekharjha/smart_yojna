@@ -1,179 +1,232 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Terms & Conditions | Smart Yojana Assistant</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Terms & Conditions | Smart Yojana Assistant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!-- Bootstrap -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
 
-<style>
-body {
-    font-family: Arial, sans-serif;
-    background: #f4faff;
-}
+    <style>
+        :root {
+            --primary-dark: #0f172a;
+            --accent-gold: #b59410;
+            --gov-blue: #1e40af;
+            --bg-light: #f8fafc;
+        }
 
-/* HERO */
-.terms-hero {
-    background: linear-gradient(135deg, #2563eb, #3b82f6);
-    color: white;
-    padding: 70px 20px;
-    text-align: center;
-}
+        /* 1. Reset defaults to ensure edge-to-edge frame lines */
+        html, body {
+            margin: 0 !important;
+            padding: 0 !important;
+            width: 100%;
+            overflow-x: hidden;
+        }
 
-.terms-hero h1 {
-    font-weight: bold;
-}
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-light);
+            color: #334155;
+            /* 2. Apply Gold frame to Start and End of the page */
+            border-top: 6px solid var(--accent-gold) !important;
+            border-bottom: 6px solid var(--accent-gold) !important;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
 
-/* CONTENT */
-.terms-card {
-    background: white;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-}
+        /* NAVIGATION */
+        .navbar {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.9) !important;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            padding: 15px 0;
+        }
+        .navbar-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+        }
 
-/* FOOTER */
-.footer {
-    background-color: #2563eb;
-    color: white;
-    padding: 40px 0;
-}
+        /* HERO */
+        .terms-hero {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        .terms-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            font-weight: bold;
+        }
 
-.footer-bottom {
-    text-align: center;
-    margin-top: 20px;
-    font-size: 14px;
-    border-top: 1px solid rgba(255,255,255,0.3);
-    padding-top: 15px;
-}
-</style>
+        /* CONTENT */
+        .terms-card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            margin-bottom: 50px;
+        }
+        .terms-card h5 {
+            color: var(--gov-blue);
+            font-weight: 700;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+
+        /* FOOTER */
+        .footer {
+            background-color: var(--primary-dark);
+            color: white;
+            padding: 40px 0;
+            margin-top: auto;
+        }
+        .footer-text {
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+    </style>
 </head>
 
 <body>
 
-<!-- NAVBAR -->
-<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+<nav class="navbar navbar-expand-lg sticky-top">
   <div class="container">
-    <a class="navbar-brand fw-bold text-primary" href="index.html">Smart Yojana Assistant</a>
+    <a class="navbar-brand fw-bold text-dark" href="index.html">
+        <i class="bi bi-shield-check text-primary"></i> 
+        <span data-key="nav_brand">SmartYojana</span>
+    </a>
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
       <span class="navbar-toggler-icon"></span>
     </button>
 
     <div class="collapse navbar-collapse" id="mainNav">
-      <ul class="navbar-nav me-auto">
-        <li class="nav-item"><a class="nav-link" href="index.html" data-key="nav_home">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="about.html" data-key="nav_about">About</a></li>
-        <li class="nav-item"><a class="nav-link active" href="terms-and-conditions.html" data-key="nav_terms">Terms & Conditions</a></li>
-        <li class="nav-item"><a class="nav-link" href="chatbot.html" data-key="nav_chat">Chat</a></li>
+      <ul class="navbar-nav ms-auto align-items-center">
+        <li class="nav-item"><a class="nav-link px-3" href="index.html" data-key="nav_home">Home</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="about.html" data-key="nav_about">About</a></li>
+        <li class="nav-item"><a class="nav-link px-3 active" href="support.html" data-key="nav_terms">Support</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="chatbot.html" data-key="nav_chat">Chat</a></li>
+        <li class="nav-item ms-lg-3">
+            <div class="btn-group border rounded shadow-sm">
+                <button class="btn btn-sm btn-light" onclick="setLanguage('en')">EN</button>
+                <button class="btn btn-sm btn-light" onclick="setLanguage('hi')">हिंदी</button>
+            </div>
+        </li>
+        <li class="nav-item ms-lg-3">
+            <a href="chatbot.html" class="btn btn-primary rounded-pill px-4" data-key="nav_check">Check Eligibility</a>
+        </li>
       </ul>
-
-      <a href="chatbot.html" class="btn btn-primary" data-key="nav_check">Check Eligibility</a>
-
-      <!-- Language Buttons -->
-      <div class="ms-3 d-flex gap-2">
-        <button class="btn btn-outline-primary btn-sm" onclick="setLanguage('en')">EN</button>
-        <button class="btn btn-outline-primary btn-sm" onclick="setLanguage('hi')">हिंदी</button>
-      </div>
     </div>
   </div>
 </nav>
 
-<!-- HERO -->
 <div class="terms-hero">
     <h1 data-key="terms_title">Terms & Conditions</h1>
-    <p class="mt-2" data-key="terms_subtitle">
-        Please read these terms carefully before using the platform
-    </p>
+    <p class="mt-2 opacity-75 lead" data-key="terms_subtitle">Please read these terms carefully before using the platform</p>
 </div>
 
-<!-- CONTENT -->
 <div class="container my-5">
     <div class="terms-card">
-
         <h5 data-key="terms_intro_title">1. Introduction</h5>
-        <p data-key="terms_intro_text">
-            By accessing or using Smart Yojana Assistant, you agree to comply
-            with these Terms and Conditions.
-        </p>
+        <p data-key="terms_intro_text">By accessing or using Smart Yojana Assistant, you agree to comply with these Terms and Conditions.</p>
 
         <h5 data-key="terms_use_title">2. Use of Platform</h5>
-        <p data-key="terms_use_text">
-            This platform is intended for informational purposes only.
-            Users should verify scheme details from official government sources
-            before applying.
-        </p>
+        <p data-key="terms_use_text">This platform is intended for informational purposes only. Users should verify scheme details from official government sources before applying.</p>
 
         <h5 data-key="terms_accuracy_title">3. Accuracy of Information</h5>
-        <p data-key="terms_accuracy_text">
-            While we aim to provide accurate information, Smart Yojana Assistant
-            does not guarantee the completeness or correctness of scheme details.
-        </p>
+        <p data-key="terms_accuracy_text">While we aim to provide accurate information, Smart Yojana Assistant does not guarantee the completeness or correctness of scheme details.</p>
 
         <h5 data-key="terms_liability_title">4. Limitation of Liability</h5>
-        <p data-key="terms_liability_text">
-            Smart Yojana Assistant shall not be responsible for any losses or
-            damages arising from the use of this platform.
-        </p>
+        <p data-key="terms_liability_text">Smart Yojana Assistant shall not be responsible for any losses or damages arising from the use of this platform.</p>
 
         <h5 data-key="terms_changes_title">5. Changes to Terms</h5>
-        <p data-key="terms_changes_text">
-            These Terms and Conditions may be updated periodically.
-            Continued use of the platform indicates acceptance of updated terms.
-        </p>
+        <p data-key="terms_changes_text">These Terms and Conditions may be updated periodically. Continued use of the platform indicates acceptance of updated terms.</p>
 
         <h5 data-key="terms_contact_title">6. Contact Information</h5>
-        <p data-key="terms_contact_text">
-            For any questions regarding these Terms and Conditions,
-            please reach out via the Contact page.
-        </p>
-
+        <p data-key="terms_contact_text">For any questions regarding these Terms and Conditions, please reach out via the Contact page.</p>
     </div>
 </div>
 
-<!-- FOOTER -->
 <footer class="footer">
-    <div class="container">
-        <div class="row g-4">
-
-            <div class="col-md-3">
-                <h6>About</h6>
-                <a class="nav-link" href="about.html">About</a>
-                <a href="#">Why is it Useful?</a>
-                <a class="nav-link"href="work.html">How It Works</a>
-            </div>
-
-            <div class="col-md-3">
-                <h6>Support</h6>
-                <a class="nav-link" href="help.html"></a>
-                <a class="nav-link" href="contact.html">Contact</a>
-                <a class="nav-link" href="support.html">User Support</a>
-            </div>
-
-            <div class="col-md-3">
-                <h6>Legal</h6>
-                <a class="nav-link"href="privacy-policy.html">Privacy Policy</a>
-                <a class="nav-link" href="terms.html">Terms & Conditions</a></div>
-
-            <div class="col-md-3">
-                <h6>Smart Yojana Assistant</h6>
-                <p>
-                    An AI-driven initiative to bridge the gap between citizens and government welfare schemes.
-                </p>
-            </div>
-
-        </div>
-
-        <div class="footer-bottom">
-            Built for Hackathon | AI for Social Good
-        </div>
+    <div class="container text-center">
+        <p class="footer-text mb-0" data-key="footer_text">Built for Hackathon | AI for Social Good</p>
+        <div class="mt-2 small opacity-50">&copy; 2026 SmartYojana AI Portal</div>
     </div>
 </footer>
-<!-- Scripts -->
+
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-<script src="lang.js"></script>
+
+<script>
+    const translations = {
+        'en': {
+            'nav_brand': 'SmartYojana',
+            'nav_home': 'Home',
+            'nav_about': 'About',
+            'nav_terms': 'Terms & Conditions',
+            'nav_chat': 'Chat',
+            'nav_check': 'Check Eligibility',
+            'terms_title': 'Terms & Conditions',
+            'terms_subtitle': 'Please read these terms carefully before using the platform',
+            'terms_intro_title': '1. Introduction',
+            'terms_intro_text': 'By accessing or using Smart Yojana Assistant, you agree to comply with these Terms and Conditions.',
+            'terms_use_title': '2. Use of Platform',
+            'terms_use_text': 'This platform is intended for informational purposes only. Users should verify scheme details from official government sources before applying.',
+            'terms_accuracy_title': '3. Accuracy of Information',
+            'terms_accuracy_text': 'While we aim to provide accurate information, Smart Yojana Assistant does not guarantee the completeness or correctness of scheme details.',
+            'terms_liability_title': '4. Limitation of Liability',
+            'terms_liability_text': 'Smart Yojana Assistant shall not be responsible for any losses or damages arising from the use of this platform.',
+            'terms_changes_title': '5. Changes to Terms',
+            'terms_changes_text': 'These Terms and Conditions may be updated periodically. Continued use of the platform indicates acceptance of updated terms.',
+            'terms_contact_title': '6. Contact Information',
+            'terms_contact_text': 'For any questions regarding these Terms and Conditions, please reach out via the Contact page.',
+            'footer_text': 'AI for Social Good'
+        },
+        'hi': {
+            'nav_brand': 'स्मार्ट योजना',
+            'nav_home': 'होम',
+            'nav_about': 'विवरण',
+            'nav_terms': 'नियम और शर्तें',
+            'nav_chat': 'चैट',
+            'nav_check': 'पात्रता जांचें',
+            'terms_title': 'नियम और शर्तें',
+            'terms_subtitle': 'प्लेटफ़ॉर्म का उपयोग करने से पहले कृपया इन शर्तों को ध्यान से पढ़ें',
+            'terms_intro_title': '1. परिचय',
+            'terms_intro_text': 'स्मार्ट योजना सहायक तक पहुँचने या उपयोग करने से, आप इन नियमों और शर्तों का पालन करने के लिए सहमत होते हैं।',
+            'terms_use_title': '2. प्लेटफ़ॉर्म का उपयोग',
+            'terms_use_text': 'यह प्लेटफ़ॉर्म केवल सूचनात्मक उद्देश्यों के लिए है। उपयोगकर्ताओं को आवेदन करने से पहले आधिकारिक सरकारी स्रोतों से योजना के विवरण को सत्यापित करना चाहिए।',
+            'terms_accuracy_title': '3. जानकारी की सटीकता',
+            'terms_accuracy_text': 'जबकि हमारा लक्ष्य सटीक जानकारी प्रदान करना है, स्मार्ट योजना सहायक योजना के विवरण की पूर्णता या शुद्धता की गारंटी नहीं देता है।',
+            'terms_liability_title': '4. दायित्व की सीमा',
+            'terms_liability_text': 'स्मार्ट योजना सहायक इस प्लेटफ़ॉर्म के उपयोग से होने वाले किसी भी नुकसान या क्षति के लिए ज़िम्मेदार नहीं होगा।',
+            'terms_changes_title': '5. शर्तों में बदलाव',
+            'terms_changes_text': 'ये नियम और शर्तें समय-समय पर अपडेट की जा सकती हैं। प्लेटफ़ॉर्म का निरंतर उपयोग अपडेट की गई शर्तों की स्वीकृति को इंगित करता है।',
+            'terms_contact_title': '6. संपर्क जानकारी',
+            'terms_contact_text': 'इन नियमों और शर्तों के संबंध में किसी भी प्रश्न के लिए, कृपया संपर्क पृष्ठ के माध्यम से संपर्क करें।',
+            'footer_text': 'सामाजिक भलाई के लिए एआई'
+        }
+    };
+
+    function setLanguage(lang) {
+        localStorage.setItem('preferredLang', lang);
+        const elements = document.querySelectorAll('[data-key]');
+        elements.forEach(el => {
+            const key = el.getAttribute('data-key');
+            if (translations[lang] && translations[lang][key]) {
+                el.innerText = translations[lang][key];
+            }
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        const savedLang = localStorage.getItem('preferredLang') || 'en';
+        setLanguage(savedLang);
+    });
+</script>
 
 </body>
 </html>

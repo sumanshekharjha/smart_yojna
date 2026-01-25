@@ -1,160 +1,188 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>How It Works | Smart Yojana Assistant</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>How It Works | Smart Yojana Assistant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!-- Bootstrap -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
 
-<!-- Icons -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-dark: #0f172a;
+            --accent-gold: #b59410;
+            --gov-blue: #1e40af;
+            --bg-light: #f8fafc;
+        }
 
-<style>
-body {
-    font-family: Arial, sans-serif;
-    background: #f4faff;
-}
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-light);
+            color: #334155;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
 
-/* HERO */
-.how-hero {
-    background: linear-gradient(135deg, #2563eb, #3b82f6);
-    color: white;
-    padding: 70px 20px;
-    text-align: center;
-}
+        /* NAVIGATION */
+        .navbar {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.9) !important;
+            border-bottom: 2px solid var(--accent-gold);
+        }
+        .navbar-brand {
+            font-family: 'Playfair Display', serif;
+        }
 
-.how-hero h1 {
-    font-weight: bold;
-}
+        /* HERO */
+        .how-hero {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
 
-/* STEP CARD */
-.step-card {
-    background: white;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-    height: 100%;
-    text-align: center;
-}
+        .how-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            font-weight: bold;
+        }
 
-.step-icon {
-    font-size: 40px;
-    color: #2563eb;
-    margin-bottom: 15px;
-}
+        /* STEP CARD */
+        .step-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            height: 100%;
+            text-align: center;
+            transition: transform 0.3s ease;
+            border: 1px solid transparent;
+        }
 
-.step-number {
-    font-size: 14px;
-    font-weight: bold;
-    color: #3b82f6;
-    margin-bottom: 10px;
-}
+        .step-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent-gold);
+        }
 
-/* FOOTER */
-.footer {
-    background-color: #2563eb;
-    color: white;
-    padding: 40px 0;
-}
+        .step-icon {
+            font-size: 45px;
+            color: var(--gov-blue);
+            margin-bottom: 20px;
+        }
 
-.footer-bottom {
-    text-align: center;
-    margin-top: 20px;
-    font-size: 14px;
-    border-top: 1px solid rgba(255,255,255,0.3);
-    padding-top: 15px;
-}
-</style>
+        .step-number {
+            font-size: 12px;
+            font-weight: 800;
+            color: var(--accent-gold);
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .step-card h5 {
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        /* FOOTER */
+        .footer {
+            background-color: var(--primary-dark);
+            color: white;
+            padding: 40px 0;
+            border-top: 3px solid var(--accent-gold);
+            margin-top: auto;
+        }
+
+        .footer-text {
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+    </style>
 </head>
 
 <body>
 
-<!-- NAVBAR -->
-<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+<nav class="navbar navbar-expand-lg sticky-top">
   <div class="container">
-    <a class="navbar-brand fw-bold text-primary" href="index.html">Smart Yojana Assistant</a>
+    <a class="navbar-brand fw-bold text-dark" href="index.html" data-key="nav_brand">
+        <i class="bi bi-shield-check text-primary"></i> SmartYojana
+    </a>
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
       <span class="navbar-toggler-icon"></span>
     </button>
 
     <div class="collapse navbar-collapse" id="mainNav">
-      <ul class="navbar-nav me-auto">
-        <li class="nav-item"><a class="nav-link" href="index.html" data-key="nav_home">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="about.html" data-key="nav_about">About</a></li>
-        <li class="nav-item"><a class="nav-link active" href="how-it-works.html" data-key="nav_how">How It Works</a></li>
-        <li class="nav-item"><a class="nav-link" href="chatbot.html" data-key="nav_chat">Chat</a></li>
+      <ul class="navbar-nav ms-auto align-items-center">
+        <li class="nav-item"><a class="nav-link px-3" href="index.html" data-key="nav_home">Home</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="about.html" data-key="nav_about">About</a></li>
+        <li class="nav-item"><a class="nav-link px-3 active" href="contact.html" data-key="nav_how">Contact</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="chatbot.html" data-key="nav_chat">Chat</a></li>
+        <li class="nav-item ms-lg-3">
+            <div class="btn-group">
+                <button class="btn btn-sm btn-outline-dark" onclick="setLanguage('en')">EN</button>
+                <button class="btn btn-sm btn-outline-dark" onclick="setLanguage('hi')">हिंदी</button>
+            </div>
+        </li>
       </ul>
-
-      <a href="chatbot.html" class="btn btn-primary" data-key="nav_check">Check Eligibility</a>
-
-      <!-- Language Buttons -->
-      <div class="ms-3 d-flex gap-2">
-        <button class="btn btn-outline-primary btn-sm" onclick="setLanguage('en')">EN</button>
-        <button class="btn btn-outline-primary btn-sm" onclick="setLanguage('hi')">हिंदी</button>
-      </div>
     </div>
   </div>
 </nav>
 
-<!-- HERO -->
 <div class="how-hero">
-    <h1 data-key="how_title">How Smart Yojana Assistant Works</h1>
-    <p class="mt-2" data-key="how_subtitle">
+    <h1 data-key="how_title">How It Works</h1>
+    <p class="mt-2 opacity-75 lead" data-key="how_subtitle">
         A simple step-by-step process to find the right government schemes
     </p>
 </div>
 
-<!-- STEPS -->
-<div class="container my-5">
+<div class="container my-5 py-5">
     <div class="row g-4">
 
-        <!-- STEP 1 -->
         <div class="col-md-3">
             <div class="step-card">
                 <div class="step-icon"><i class="bi bi-chat-dots"></i></div>
-                <div class="step-number" data-key="step1_num">STEP 1</div>
+                <div class="step-number" data-key="step1_num">Step 1</div>
                 <h5 data-key="step1_title">Start Chat</h5>
-                <p data-key="step1_desc">
-                    Open the chatbot and begin the eligibility check.
+                <p class="text-muted small" data-key="step1_desc">
+                    Access our AI Assistant and initiate the eligibility dialogue.
                 </p>
             </div>
         </div>
 
-        <!-- STEP 2 -->
         <div class="col-md-3">
             <div class="step-card">
                 <div class="step-icon"><i class="bi bi-person-check"></i></div>
-                <div class="step-number" data-key="step2_num">STEP 2</div>
-                <h5 data-key="step2_title">Answer Simple Questions</h5>
-                <p data-key="step2_desc">
-                    Provide basic details like age, income, and category.
+                <div class="step-number" data-key="step2_num">Step 2</div>
+                <h5 data-key="step2_title">Share Details</h5>
+                <p class="text-muted small" data-key="step2_desc">
+                    Answer simple questions about age, income, and occupation.
                 </p>
             </div>
         </div>
 
-        <!-- STEP 3 -->
         <div class="col-md-3">
             <div class="step-card">
-                <div class="step-icon"><i class="bi bi-search"></i></div>
-                <div class="step-number" data-key="step3_num">STEP 3</div>
-                <h5 data-key="step3_title">AI Matches Schemes</h5>
-                <p data-key="step3_desc">
-                    AI analyzes your details and finds suitable schemes.
+                <div class="step-icon"><i class="bi bi-cpu"></i></div>
+                <div class="step-number" data-key="step3_num">Step 3</div>
+                <h5 data-key="step3_title">AI Analysis</h5>
+                <p class="text-muted small" data-key="step3_desc">
+                    Our AI cross-references 500+ schemes to find your matches.
                 </p>
             </div>
         </div>
 
-        <!-- STEP 4 -->
         <div class="col-md-3">
             <div class="step-card">
-                <div class="step-icon"><i class="bi bi-file-earmark-text"></i></div>
-                <div class="step-number" data-key="step4_num">STEP 4</div>
-                <h5 data-key="step4_title">Get Scheme Details</h5>
-                <p data-key="step4_desc">
-                    View benefits, eligibility, and required documents.
+                <div class="step-icon"><i class="bi bi-file-earmark-pdf"></i></div>
+                <div class="step-number" data-key="step4_num">Step 4</div>
+                <h5 data-key="step4_title">Get Results</h5>
+                <p class="text-muted small" data-key="step4_desc">
+                    Receive a tailored list with documents and benefit details.
                 </p>
             </div>
         </div>
@@ -162,47 +190,79 @@ body {
     </div>
 </div>
 
-<!-- FOOTER -->
 <footer class="footer">
-    <div class="container">
-        <div class="row g-4">
-
-            <div class="col-md-3">
-                <h6>About</h6>
-                <a class="nav-link" href="about.html">About</a>
-                <a href="#">Why is it Useful?</a>
-                <a class="nav-link"href="work.html">How It Works</a>
-            </div>
-
-            <div class="col-md-3">
-                <h6>Support</h6>
-                <a class="nav-link" href="help.html"></a>
-                <a class="nav-link" href="contact.html">Contact</a>
-                <a class="nav-link" href="support.html">User Support</a>
-            </div>
-
-            <div class="col-md-3">
-                <h6>Legal</h6>
-                <a class="nav-link"href="privacy-policy.html">Privacy Policy</a>
-                <a class="nav-link" href="terms.html">Terms & Conditions</a></div>
-
-            <div class="col-md-3">
-                <h6>Smart Yojana Assistant</h6>
-                <p>
-                    An AI-driven initiative to bridge the gap between citizens and government welfare schemes.
-                </p>
-            </div>
-
-        </div>
-
-        <div class="footer-bottom">
-            Built for Hackathon | AI for Social Good
-        </div>
+    <div class="container text-center">
+        <p class="footer-text mb-0" data-key="footer_text">AI for Social Good</p>
+        <div class="mt-2 small opacity-50">&copy; 2026 SmartYojana AI Portal</div>
     </div>
 </footer>
-<!-- Scripts -->
+
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-<script src="lang.js"></script>
+
+<script>
+    const translations = {
+        'en': {
+            'nav_brand': 'SmartYojana',
+            'nav_home': 'Home',
+            'nav_about': 'About',
+            'nav_how': 'How It Works',
+            'nav_chat': 'Chat',
+            'how_title': 'How It Works',
+            'how_subtitle': 'A simple step-by-step process to find the right government schemes',
+            'step1_num': 'Step 1',
+            'step1_title': 'Start Chat',
+            'step1_desc': 'Access our AI Assistant and initiate the eligibility dialogue.',
+            'step2_num': 'Step 2',
+            'step2_title': 'Share Details',
+            'step2_desc': 'Answer simple questions about age, income, and occupation.',
+            'step3_num': 'Step 3',
+            'step3_title': 'AI Analysis',
+            'step3_desc': 'Our AI cross-references 500+ schemes to find your matches.',
+            'step4_num': 'Step 4',
+            'step4_title': 'Get Results',
+            'step4_desc': 'Receive a tailored list with documents and benefit details.',
+            'footer_text': 'AI for Social Good'
+        },
+        'hi': {
+            'nav_brand': 'स्मार्ट योजना',
+            'nav_home': 'होम',
+            'nav_about': 'विवरण',
+            'nav_how': 'प्रक्रिया',
+            'nav_chat': 'चैट',
+            'how_title': 'यह कैसे काम करता है',
+            'how_subtitle': 'सही सरकारी योजनाओं को खोजने की एक सरल चरण-दर-चरण प्रक्रिया',
+            'step1_num': 'चरण 1',
+            'step1_title': 'चैट शुरू करें',
+            'step1_desc': 'हमारे एआई सहायक तक पहुंचें और बातचीत शुरू करें।',
+            'step2_num': 'चरण 2',
+            'step2_title': 'विवरण साझा करें',
+            'step2_desc': 'आयु, आय और व्यवसाय के बारे में सरल प्रश्नों के उत्तर दें।',
+            'step3_num': 'चरण 3',
+            'step3_title': 'एआई विश्लेषण',
+            'step3_desc': 'हमारा एआई आपके मिलान खोजने के लिए 500+ योजनाओं की जांच करता है।',
+            'step4_num': 'चरण 4',
+            'step4_title': 'परिणाम प्राप्त करें',
+            'step4_desc': 'दस्तावेजों और लाभ विवरणों के साथ एक अनुकूलित सूची प्राप्त करें।',
+            'footer_text': 'सामाजिक भलाई के लिए एआई'
+        }
+    };
+
+    function setLanguage(lang) {
+        localStorage.setItem('preferredLang', lang);
+        const elements = document.querySelectorAll('[data-key]');
+        elements.forEach(el => {
+            const key = el.getAttribute('data-key');
+            if (translations[lang] && translations[lang][key]) {
+                el.innerText = translations[lang][key];
+            }
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        const savedLang = localStorage.getItem('preferredLang') || 'en';
+        setLanguage(savedLang);
+    });
+</script>
 
 </body>
 </html>

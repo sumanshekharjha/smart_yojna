@@ -1,151 +1,186 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Contact Us | Smart Yojana Assistant</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Contact Us | Smart Yojana Assistant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!-- Bootstrap -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
 
-<!-- Icons -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-dark: #0f172a;
+            --accent-gold: #b59410;
+            --gov-blue: #1e40af;
+            --bg-light: #f8fafc;
+        }
 
-<style>
-body {
-    font-family: Arial, sans-serif;
-    background: #f4faff;
-}
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-light);
+            color: #334155;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
 
-/* HERO */
-.contact-hero {
-    background: linear-gradient(135deg, #2563eb, #3b82f6);
-    color: white;
-    padding: 70px 20px;
-    text-align: center;
-}
+        /* NAVIGATION */
+        .navbar {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.9) !important;
+            border-bottom: 2px solid var(--accent-gold);
+        }
+        .navbar-brand {
+            font-family: 'Playfair Display', serif;
+        }
 
-.contact-hero h1 {
-    font-weight: bold;
-}
+        /* HERO */
+        .contact-hero {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
 
-/* CARD */
-.contact-card {
-    background: white;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-}
+        .contact-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            font-weight: bold;
+        }
 
-/* FOOTER */
-.footer {
-    background-color: #2563eb;
-    color: white;
-    padding: 40px 0;
-}
+        /* CARD */
+        .contact-card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border: 1px solid transparent;
+            transition: 0.3s;
+        }
+        .contact-card:hover {
+            border-color: var(--accent-gold);
+        }
 
-.footer a {
-    color: white;
-    text-decoration: none;
-    display: block;
-    margin-bottom: 8px;
-    font-size: 14px;
-}
+        .info-icon {
+            font-size: 1.5rem;
+            color: var(--gov-blue);
+            margin-right: 15px;
+        }
 
-.footer a:hover {
-    text-decoration: underline;
-}
+        .form-control {
+            border-radius: 10px;
+            padding: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .form-control:focus {
+            border-color: var(--accent-gold);
+            box-shadow: none;
+        }
 
-.footer-bottom {
-    text-align: center;
-    margin-top: 20px;
-    font-size: 14px;
-    border-top: 1px solid rgba(255,255,255,0.3);
-    padding-top: 15px;
-}
-</style>
+        /* FOOTER */
+        .footer {
+            background-color: var(--primary-dark);
+            color: white;
+            padding: 40px 0;
+            border-top: 3px solid var(--accent-gold);
+            margin-top: auto;
+        }
+        .footer-text {
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+    </style>
 </head>
 
 <body>
 
-<!-- NAVBAR -->
-<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+<nav class="navbar navbar-expand-lg sticky-top">
   <div class="container">
-    <a class="navbar-brand fw-bold text-primary" href="index.html">Smart Yojana Assistant</a>
+    <a class="navbar-brand fw-bold text-dark" href="index.html" data-key="nav_brand">
+        <i class="bi bi-shield-check text-primary"></i> SmartYojana
+    </a>
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
       <span class="navbar-toggler-icon"></span>
     </button>
 
     <div class="collapse navbar-collapse" id="mainNav">
-      <ul class="navbar-nav me-auto">
-        <li class="nav-item"><a class="nav-link" href="index.html" data-key="nav_home">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="about.html" data-key="nav_about">About</a></li>
-        <li class="nav-item"><a class="nav-link active" href="contact.html" data-key="nav_contact">Contact</a></li>
-        <li class="nav-item"><a class="nav-link" href="chatbot.html" data-key="nav_chat">Chat</a></li>
+      <ul class="navbar-nav ms-auto align-items-center">
+        <li class="nav-item"><a class="nav-link px-3" href="index.html" data-key="nav_home">Home</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="about.html" data-key="nav_about">About</a></li>
+        <li class="nav-item"><a class="nav-link px-3 active" href="contact.html" data-key="nav_contact">Contact</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="chatbot.html" data-key="nav_chat">Chat</a></li>
+        <li class="nav-item ms-lg-3">
+            <div class="btn-group">
+                <button class="btn btn-sm btn-outline-dark" onclick="setLanguage('en')">EN</button>
+                <button class="btn btn-sm btn-outline-dark" onclick="setLanguage('hi')">हिंदी</button>
+            </div>
+        </li>
       </ul>
-
-      <a href="chatbot.html" class="btn btn-primary" data-key="nav_check">Check Eligibility</a>
-
-      <!-- Language Buttons -->
-      <div class="ms-3 d-flex gap-2">
-        <button class="btn btn-outline-primary btn-sm" onclick="setLanguage('en')">EN</button>
-        <button class="btn btn-outline-primary btn-sm" onclick="setLanguage('hi')">हिंदी</button>
-      </div>
     </div>
   </div>
 </nav>
 
-<!-- HERO -->
 <div class="contact-hero">
     <h1 data-key="contact_title">Contact Us</h1>
-    <p class="mt-2" data-key="contact_subtitle">
+    <p class="mt-2 opacity-75 lead" data-key="contact_subtitle">
         Have questions or feedback? We’d love to hear from you.
     </p>
 </div>
 
-<!-- CONTACT SECTION -->
-<div class="container my-5">
+<div class="container my-5 py-5">
     <div class="row g-4">
 
-        <!-- CONTACT INFO -->
         <div class="col-md-4">
             <div class="contact-card h-100">
-                <h5 class="mb-3" data-key="contact_info">Contact Information</h5>
+                <h4 class="mb-4 fw-bold" data-key="contact_info">Information</h4>
 
-                <p><i class="bi bi-envelope text-primary"></i> support@smartyojana.ai</p>
-                <p><i class="bi bi-geo-alt text-primary"></i> India</p>
-                <p><i class="bi bi-info-circle text-primary"></i>
-                   <span data-key="contact_note">
-                     For general queries related to government schemes.
-                   </span>
+                <div class="d-flex align-items-center mb-3">
+                    <i class="bi bi-envelope info-icon"></i>
+                    <span>support@smartyojana.ai</span>
+                </div>
+                <div class="d-flex align-items-center mb-3">
+                    <i class="bi bi-geo-alt info-icon"></i>
+                    <span data-key="contact_location">New Delhi, India</span>
+                </div>
+                <div class="d-flex align-items-start mb-3">
+                    <i class="bi bi-clock info-icon"></i>
+                    <span data-key="contact_hours">Mon - Fri: 9:00 AM - 6:00 PM</span>
+                </div>
+                
+                <hr class="my-4">
+                <p class="text-muted small" data-key="contact_note">
+                    Our helpdesk handles queries related to scheme eligibility, technical support, and general feedback.
                 </p>
             </div>
         </div>
 
-        <!-- CONTACT FORM -->
         <div class="col-md-8">
             <div class="contact-card">
-                <h5 class="mb-3" data-key="contact_form_title">Send Us a Message</h5>
+                <h4 class="mb-4 fw-bold" data-key="contact_form_title">Send Us a Message</h4>
 
                 <form>
-                    <div class="mb-3">
-                        <label class="form-label" data-key="contact_name">Your Name</label>
-                        <input type="text" class="form-control" required>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label small fw-bold" data-key="contact_name">Your Name</label>
+                            <input type="text" class="form-control" placeholder="Enter name" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label small fw-bold" data-key="contact_email">Email Address</label>
+                            <input type="email" class="form-control" placeholder="Enter email" required>
+                        </div>
                     </div>
 
                     <div class="mb-3">
-                        <label class="form-label" data-key="contact_email">Email Address</label>
-                        <input type="email" class="form-control" required>
+                        <label class="form-label small fw-bold" data-key="contact_message">Message</label>
+                        <textarea class="form-control" rows="5" placeholder="How can we help you?" required></textarea>
                     </div>
 
-                    <div class="mb-3">
-                        <label class="form-label" data-key="contact_message">Message</label>
-                        <textarea class="form-control" rows="4" required></textarea>
-                    </div>
-
-                    <button type="submit" class="btn btn-primary" data-key="contact_submit">
-                        Submit
+                    <button type="submit" class="btn btn-warning rounded-pill px-5 py-2 fw-bold" data-key="contact_submit">
+                        Submit Message
                     </button>
                 </form>
             </div>
@@ -154,47 +189,73 @@ body {
     </div>
 </div>
 
-<!-- FOOTER -->
 <footer class="footer">
-    <div class="container">
-        <div class="row g-4">
-
-            <div class="col-md-3">
-                <h6>About</h6>
-                <a class="nav-link" href="about.html">About</a>
-                <a href="#">Why is it Useful?</a>
-                <a class="nav-link"href="work.html">How It Works</a>
-            </div>
-
-            <div class="col-md-3">
-                <h6>Support</h6>
-                <a class="nav-link" href="help.html"></a>
-                <a class="nav-link" href="contact.html">Contact</a>
-                <a class="nav-link" href="support.html">User Support</a>
-            </div>
-
-            <div class="col-md-3">
-                <h6>Legal</h6>
-                <a class="nav-link"href="privacy-policy.html">Privacy Policy</a>
-                <a class="nav-link" href="terms.html">Terms & Conditions</a></div>
-
-            <div class="col-md-3">
-                <h6>Smart Yojana Assistant</h6>
-                <p>
-                    An AI-driven initiative to bridge the gap between citizens and government welfare schemes.
-                </p>
-            </div>
-
-        </div>
-
-        <div class="footer-bottom">
-            Built for Hackathon | AI for Social Good
-        </div>
+    <div class="container text-center">
+        <p class="footer-text mb-0" data-key="footer_text">AI for Social Good</p>
+        <div class="mt-2 small opacity-50">&copy; 2026 SmartYojana AI Portal</div>
     </div>
 </footer>
-<!-- Scripts -->
+
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-<script src="lang.js"></script>
+
+<script>
+    const translations = {
+        'en': {
+            'nav_brand': 'SmartYojana',
+            'nav_home': 'Home',
+            'nav_about': 'About',
+            'nav_contact': 'Contact',
+            'nav_chat': 'Chat',
+            'contact_title': 'Contact Us',
+            'contact_subtitle': 'Have questions or feedback? We’d love to hear from you.',
+            'contact_info': 'Information',
+            'contact_location': 'Jaipur, India',
+            'contact_hours': 'Mon - Fri: 9:00 AM - 6:00 PM',
+            'contact_note': 'Our helpdesk handles queries related to scheme eligibility, technical support, and general feedback.',
+            'contact_form_title': 'Send Us a Message',
+            'contact_name': 'Your Name',
+            'contact_email': 'Email Address',
+            'contact_message': 'Message',
+            'contact_submit': 'Submit Message',
+            'footer_text': 'AI for Social Good'
+        },
+        'hi': {
+            'nav_brand': 'स्मार्ट योजना',
+            'nav_home': 'होम',
+            'nav_about': 'विवरण',
+            'nav_contact': 'संपर्क',
+            'nav_chat': 'चैट',
+            'contact_title': 'संपर्क करें',
+            'contact_subtitle': 'प्रश्न या प्रतिक्रिया है? हमें आपसे सुनना अच्छा लगेगा।',
+            'contact_info': 'जानकारी',
+            'contact_location': 'जयपुर, भारत',
+            'contact_hours': 'सोम - शुक्र: सुबह 9:00 - शाम 6:00',
+            'contact_note': 'हमारा हेल्पडेस्क योजना पात्रता, तकनीकी सहायता और सामान्य प्रतिक्रिया से संबंधित प्रश्नों को संभालता है।',
+            'contact_form_title': 'हमें संदेश भेजें',
+            'contact_name': 'आपका नाम',
+            'contact_email': 'ईमेल पता',
+            'contact_message': 'संदेश',
+            'contact_submit': 'संदेश भेजें',
+            'footer_text': 'सामाजिक भलाई के लिए एआई'
+        }
+    };
+
+    function setLanguage(lang) {
+        localStorage.setItem('preferredLang', lang);
+        const elements = document.querySelectorAll('[data-key]');
+        elements.forEach(el => {
+            const key = el.getAttribute('data-key');
+            if (translations[lang] && translations[lang][key]) {
+                el.innerText = translations[lang][key];
+            }
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        const savedLang = localStorage.getItem('preferredLang') || 'en';
+        setLanguage(savedLang);
+    });
+</script>
 
 </body>
 </html>
