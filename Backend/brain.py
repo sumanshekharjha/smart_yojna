@@ -1,7 +1,6 @@
 import pandas as pd
 import os
 import re
-from textblob import TextBlob
 import logging
 
 # Set up logging
